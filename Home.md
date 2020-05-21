@@ -9,3 +9,6 @@ Web:
 2. Open notepad++.exe or gedit
 3. In all file .php (index, actions/) change: `"connect = mysqli_connect("mysql.yoursite.com", "userdb", "passwd", "hamlog");"`
 4. Import .sql file in **example/** into mysql
+
+73s.
+PU2AAJ
